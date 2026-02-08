@@ -4,7 +4,7 @@ param(
   [string[]]$targets = 'default'
 )
 
-$ErrorActionPreference = "Stop"
+$ErrorActionPreference = 'Stop'
 
 # Boostrap posh-build
 $build_dir = Join-Path $path ".build"
@@ -42,3 +42,4 @@ target publish {
 }
 
 Start-Build $targets
+
